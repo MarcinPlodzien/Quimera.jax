@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Quimera.jax in your work, please cite it as below."
+type: software
+title: "Quimera.jax: matrix-free simulation of hybrid qudit-boson quantum registers in JAX"
+authors:
+  - family-names: "Płodzień"
+    given-names: "Marcin"
+version: "0.2.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/MarcinPlodzien/Quimera.jax"
+keywords:
+  - quantum simulation
+  - qudits
+  - bosonic modes
+  - cavity QED
+  - JAX
+  - matrix-free
