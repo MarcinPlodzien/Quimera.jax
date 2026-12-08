@@ -68,13 +68,13 @@ import functools
 
 import jax
 import jax.numpy as jnp
-import jax.scipy.linalg
 import numpy as np
 import scipy.sparse as sparse
 
 from . import configuration
 
 configuration.check_explicit_configuration(__name__)
+from . import matrix_exponential   # noqa: E402
 from . import type_checks   # noqa: E402
 from .configuration import COMPLEX_DTYPE   # noqa: E402
 from .configuration import DTYPES_OF_PRECISION   # noqa: E402
@@ -202,7 +202,7 @@ def get_displacement_operator(alpha, n_max) -> Array:
     alpha = type_checks.get_complex_scalar(alpha, "alpha")
     annihilation = get_annihilation_operator(n_max)
     generator = alpha * annihilation.conj().T - jnp.conj(alpha) * annihilation
-    return jax.scipy.linalg.expm(generator)
+    return matrix_exponential.expm(generator, 20)
 
 
 def get_squeezing_operator(z, n_max) -> Array:
@@ -219,7 +219,7 @@ def get_squeezing_operator(z, n_max) -> Array:
     annihilation = get_annihilation_operator(n_max)
     creation = annihilation.conj().T
     generator = 0.5 * (jnp.conj(z) * annihilation @ annihilation - z * creation @ creation)
-    return jax.scipy.linalg.expm(generator)
+    return matrix_exponential.expm(generator, 20)
 
 
 def _two_mode(first_labels, second_labels, n_max_1, n_max_2) -> Array:

@@ -10,6 +10,9 @@ Boson baths support loss, thermal pumping and number dephasing, density evolutio
 counts. See the implementation audit for the numerical, validation and cutoff-diagnostic repairs.
 Six argument checks inherited from the former engine, which no module called and whose unitarity message pointed to a
 function Quimera does not have, are removed from `type_checks`.
+The displacement and squeezing operators and the dense Lindblad propagator use `matrix_exponential.expm` in place
+of `jax.scipy.linalg.expm`, which loses up to 1e-9 for 1-norms just below its scaling thresholds (D(1.5 - 0.7i)
+at n_max = 11 differed from `qutip.displace` by 1.5e-10; now 4e-16).
 
 ## 0.1.0 (2026-12-07)
 

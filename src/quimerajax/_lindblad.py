@@ -7,7 +7,7 @@ import jax.numpy as jnp
 from . import configuration
 
 configuration.check_explicit_configuration(__name__)
-from . import _tensor, closed_system_dynamics as closed, hybrid_register as hybrid
+from . import _tensor, closed_system_dynamics as closed, hybrid_register as hybrid, matrix_exponential
 from .configuration import COMPLEX_DTYPE, REAL_DTYPE
 
 
@@ -22,7 +22,7 @@ def dense_evolution(rho, terms, jumps, dims, sites, jump_sites, steps, dt):
         metric = local.conj().T @ local
         generator += rate * (jnp.kron(local, local.conj()) -
                              (jnp.kron(metric, identity) + jnp.kron(identity, metric.T)) / 2)
-    propagator = jax.scipy.linalg.expm(dt * generator, max_squarings=64)
+    propagator = matrix_exponential.expm(dt * generator, 64)
     final, _ = jax.lax.scan(lambda x, _: (propagator @ x, None), rho.reshape(-1), None, length=steps)
     return final.reshape(rho.shape)
 
