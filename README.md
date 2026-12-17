@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo/quimera-jax-logo-dark.png">
-    <img src="logo/quimera-jax-logo.png" alt="Quimera.jax logo" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarcinPlodzien/Quimera.jax/main/logo/quimera-jax-logo-dark.png">
+    <img src="https://raw.githubusercontent.com/MarcinPlodzien/Quimera.jax/main/logo/quimera-jax-logo.png" alt="Quimera.jax logo" width="420">
   </picture>
 </p>
 
