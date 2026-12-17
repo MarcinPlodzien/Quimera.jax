@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quimerajax"
+version = "0.1.2"
+description = "A matrix-free JAX simulator of hybrid quantum registers: qudits of any dimension and bosonic modes with explicit cutoffs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Marcin Płodzień"}]
+keywords = ["qudit", "boson", "cavity QED", "jax", "quantum simulation", "hybrid quantum systems"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["jax>=0.12.1", "jaxlib>=0.12.1", "numpy>=2.4", "scipy>=1.18"]
+
+[project.urls]
+Repository = "https://github.com/MarcinPlodzien/Quimera.jax"
+
+[project.optional-dependencies]
+test = ["pytest>=9.0", "qutip>=5.3"]
+notebooks = ["jupyter", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
