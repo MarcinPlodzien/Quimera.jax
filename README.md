@@ -16,7 +16,16 @@ Runtime dependencies are JAX, jaxlib, NumPy and SciPy. QuTiP supplies test refer
 
 ## Installation
 
-From this checkout, install the package with `python -m pip install .`. To run the numerical tests:
+Install the package directly from GitHub:
+
+```bash
+python -m pip install "git+https://github.com/MarcinPlodzien/Quimera.jax.git"
+```
+
+Every session chooses the precision and the device before importing a physics module, for example with
+`QUIMERAJAX_PRECISION=double QUIMERAJAX_DEVICE=cpu` (see below).
+
+From a local checkout, install the package with `python -m pip install .`. To run the numerical tests:
 
 ```bash
 python -m pip install ".[test]"
