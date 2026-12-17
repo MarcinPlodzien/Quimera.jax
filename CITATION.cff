@@ -5,7 +5,7 @@ title: "Quimera.jax: matrix-free simulation of hybrid qudit-boson quantum regist
 authors:
   - family-names: "Płodzień"
     given-names: "Marcin"
-version: "0.2.0"
+version: "0.1.0"
 date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/MarcinPlodzien/Quimera.jax"

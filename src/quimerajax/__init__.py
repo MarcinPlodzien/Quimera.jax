@@ -4,4 +4,4 @@ Choose precision and device via quimerajax.configuration before importing physic
 """
 from . import configuration
 
-__version__ = "0.2.0"
+__version__ = "0.1.0"

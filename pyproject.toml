@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "quimerajax"
-version = "0.2.0"
+version = "0.1.0"
 description = "A matrix-free JAX simulator of hybrid quantum registers: qudits of any dimension and bosonic modes with explicit cutoffs"
 readme = "README.md"
 requires-python = ">=3.10"

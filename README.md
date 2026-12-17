@@ -11,7 +11,7 @@ Matrix-free JAX simulator of hybrid quantum registers: qudits of any local dimen
 mixed in one register (qudits on a bosonic bus, spin-boson and cavity models, several coupled modes). Named after
 the chimera (Spanish and Portuguese quimera), a creature made of different animals.
 
-Quimera 0.2.0 ships its own contractions, propagators, Lindblad equation and quantum trajectories.
+Quimera ships its own contractions, propagators, Lindblad equation and quantum trajectories.
 Runtime dependencies are JAX, jaxlib, NumPy and SciPy. QuTiP supplies test references.
 
 ## Installation

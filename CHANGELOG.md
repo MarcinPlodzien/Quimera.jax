@@ -3,9 +3,9 @@
 Versions follow [semantic versioning](https://semver.org); before 1.0 a minor version may break the API. Details,
 reproductions and tests of every fix are in [TO_FIX.md](TO_FIX.md).
 
-## 0.2.0 (2026-12-07)
+## 0.1.0 (2026-12-17)
 
-Quimera now ships its tensor, spin, unitary and Lindblad kernels and owns its precision configuration.
+First public release. Quimera ships its tensor, spin, unitary and Lindblad kernels and owns its precision configuration.
 Boson baths support loss, thermal pumping and number dephasing, density evolution and per-channel trajectory
 counts. See the implementation audit for the numerical, validation and cutoff-diagnostic repairs.
 Six argument checks inherited from the former engine, which no module called and whose unitarity message pointed to a
@@ -14,9 +14,9 @@ The displacement and squeezing operators and the dense Lindblad propagator use `
 of `jax.scipy.linalg.expm`, which loses up to 1e-9 for 1-norms just below its scaling thresholds (D(1.5 - 0.7i)
 at n_max = 11 differed from `qutip.displace` by 1.5e-10; now 4e-16).
 
-## 0.1.0 (2026-12-07)
+### Private development before the first release (2026-12-07)
 
-First version (private), phases 0 to 2 of [PLAN.md](PLAN.md).
+Phases 0 to 2 of [PLAN.md](PLAN.md).
 
 ### Precision controls
 
